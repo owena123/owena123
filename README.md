@@ -24,10 +24,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Privacy Policy Analyzer](https://github.com/YOUR-USERNAME/TODO)** | Real-time, LLM-supported system that reads privacy policies and Terms of Service and explains what you're agreeing to. Backed by my IEEE CCWC 2026 paper. | Python, LLMs |
+| **[Privacy Policy Analyzer](https://github.com/owena123/terms-guard)** | Real-time, LLM-supported system that reads privacy policies and Terms of Service and explains what you're agreeing to. Backed by my IEEE CCWC 2026 paper. | Python, LLMs |
 | **[5-Stage Pipelined CPU](https://github.com/YOUR-USERNAME/TODO)** | Classic IF/ID/EX/MEM/WB pipelined processor built for computer architecture. TODO: note hazard handling / forwarding / ISA. | TODO: Verilog / VHDL |
 | **[AVR Motor Controller](https://github.com/YOUR-USERNAME/TODO)** | Bare-metal AVR state machine (off/on/brake, CW/CCW) using direct register access, external interrupts, PWM speed control from a potentiometer, and a TB6612FNG motor driver isolated through PC817 optocouplers. | C/C++, AVR, ATmega |
-| **[Training Plan Dashboards](https://github.com/YOUR-USERNAME/TODO)** | Interactive dashboards for a 51-week Ironman 70.3 plan and a road cycling + gym plan, with phasing and scheduling. | HTML, CSS, JavaScript |
+| **[Training Plan Dashboards](https://github.com/owena123/ironman-training)** | Interactive dashboards for a 51-week Ironman 70.3 plan and a road cycling + gym plan, with phasing and scheduling. | HTML, CSS, JavaScript |
 
 ---
 
@@ -49,6 +49,6 @@
 ### GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=owena123&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owena123&layout=compact&hide_border=true&theme=tokyonight" />
 </p>
