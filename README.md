@@ -1,3 +1,4 @@
+<!-- GitHub profile README. Put this in a public repo named exactly YOUR-USERNAME (e.g. github.com/owenandrews/owenandrews). Replace every YOUR-USERNAME and link marked TODO. -->
 <h1 align="center">Hi, I'm Owen Andrews </h1>
 <p align="center">
   Electrical &amp; Computer Engineering at Virginia Military Institute · Embedded systems · Computer architecture · Applied AI · Backend Software Engineering
@@ -24,10 +25,11 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Privacy Policy Analyzer](https://github.com/owena123/terms-guard)** | Real-time, LLM-supported system that reads privacy policies and Terms of Service and explains what you're agreeing to. Backed by my IEEE CCWC 2026 paper. | Python, LLMs |
-| **[5-Stage Pipelined CPU](https://github.com/YOUR-USERNAME/TODO)** | Classic IF/ID/EX/MEM/WB pipelined processor built for computer architecture. TODO: note hazard handling / forwarding / ISA. | TODO: Verilog / VHDL |
-| **[AVR Motor Controller](https://github.com/YOUR-USERNAME/TODO)** | Bare-metal AVR state machine (off/on/brake, CW/CCW) using direct register access, external interrupts, PWM speed control from a potentiometer, and a TB6612FNG motor driver isolated through PC817 optocouplers. | C/C++, AVR, ATmega |
+| **[Privacy Policy Analyzer](https://github.com/owena123/terms-guard)** | Real-time, LLM-supported system that reads privacy policies and Terms of Service and explains what you're agreeing to. Backed by my IEEE CCWC 2026 paper. | Python, Java, LLMs  [Python Code](https://github.com/owena123/policychat) |
 | **[Training Plan Dashboards](https://github.com/owena123/ironman-training)** | Interactive dashboards for a 51-week Ironman 70.3 plan and a road cycling + gym plan, with phasing and scheduling. | HTML, CSS, JavaScript |
+<!-- | **[5-Stage Pipelined CPU](https://github.com/YOUR-USERNAME/TODO)** | Classic IF/ID/EX/MEM/WB pipelined processor built for computer architecture. TODO: note hazard handling / forwarding / ISA. | TODO: Verilog / VHDL | -->
+<!-- | **[AVR Motor Controller](https://github.com/YOUR-USERNAME/TODO)** | Bare-metal AVR state machine (off/on/brake, CW/CCW) using direct register access, external interrupts, PWM speed control from a potentiometer, and a TB6612FNG motor driver isolated through PC817 optocouplers. | C/C++, AVR, ATmega | -->
+
 
 ---
 
