@@ -47,10 +47,3 @@
 </p>
 
 ---
-
-### GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=owena123&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owena123&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
