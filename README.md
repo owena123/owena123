@@ -2,8 +2,9 @@
 <h1 align="center">Hi, I'm Owen Andrews </h1>
 <p align="center">
   Electrical &amp; Computer Engineering at Virginia Military Institute · Embedded systems · Computer architecture · Applied AI · Backend Software Engineering
+  <p align="center">
+    https://owena123.github.io/
 </p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/owena12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:andrewsot28@vmi.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
